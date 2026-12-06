@@ -30,9 +30,9 @@
       title: 'Featured Edit 01',
       category: 'Short-Form / Creator',
       description: 'Replace with a short note on the footage provided, pacing, and edit style.',
-      duration: '0:45',
+      duration: '0:20',
       aspect: '9:16',
-      videoUrl: 'assets/edit1.mp4',
+      videoUrl: 'https://youtube.com/shorts/N-4fEQHKAmQ',
       thumbnailUrl: ''
     },
     {
@@ -40,9 +40,9 @@
       title: 'Featured Edit 02',
       category: 'Podcast / Talking Head',
       description: 'Replace with a short note on how you shaped the raw recording into a tight clip.',
-      duration: '0:52',
+      duration: '0:46',
       aspect: '9:16',
-      videoUrl: 'assets/edit2.mp4',
+      videoUrl: 'https://youtube.com/shorts/LRKuiDErxz8',
       thumbnailUrl: ''
     },
     {
@@ -50,9 +50,9 @@
       title: 'Featured Edit 03',
       category: 'Gaming / Highlights',
       description: 'Replace with a short note on timing, captions, sound design, or storytelling.',
-      duration: '0:38',
+      duration: '1:28',
       aspect: '9:16',
-      videoUrl: 'assets/edit3.mp4',
+      videoUrl: 'https://youtube.com/shorts/zfTR7a64IHs',
       thumbnailUrl: ''
     }
   ];
