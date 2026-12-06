@@ -12,7 +12,7 @@
      the clean placeholder frame.
   */
   const HERO_VIDEO = {
-    videoUrl: '',
+    videoUrl: 'assets/edit1.mp4',
     label: '9:16 Vertical',
     note: 'Supplied Footage'
   };
@@ -32,7 +32,7 @@
       description: 'Replace with a short note on the footage provided, pacing, and edit style.',
       duration: '0:45',
       aspect: '9:16',
-      videoUrl: '',
+      videoUrl: 'assets/edit1.mp4',
       thumbnailUrl: ''
     },
     {
@@ -42,7 +42,7 @@
       description: 'Replace with a short note on how you shaped the raw recording into a tight clip.',
       duration: '0:52',
       aspect: '9:16',
-      videoUrl: '',
+      videoUrl: 'assets/edit2.mp4',
       thumbnailUrl: ''
     },
     {
@@ -52,7 +52,7 @@
       description: 'Replace with a short note on timing, captions, sound design, or storytelling.',
       duration: '0:38',
       aspect: '9:16',
-      videoUrl: '',
+      videoUrl: 'assets/edit3.mp4',
       thumbnailUrl: ''
     }
   ];
