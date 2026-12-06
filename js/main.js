@@ -12,7 +12,7 @@
      the clean placeholder frame.
   */
   const HERO_VIDEO = {
-    videoUrl: 'assets/edit1.mp4',
+    videoUrl: 'https://youtube.com/shorts/zfTR7a64IHs',
     label: '9:16 Vertical',
     note: 'Supplied Footage'
   };
